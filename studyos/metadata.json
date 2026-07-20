@@ -1,0 +1,6 @@
+{
+  "name": "StudyOS",
+  "description": "A smart study planner and progression tracker for university students, emphasizing clarity over chaos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
